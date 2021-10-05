@@ -35,7 +35,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 ![Enrolments Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/images/test1.PNG)    
 
 
-[Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/tests/test1.txt
+[Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/tests/test1.txt)
 
 ## New Requirements
 1. A new class called Module
