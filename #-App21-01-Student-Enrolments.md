@@ -32,7 +32,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 | BB1BMI1 | BSc Business Management |
 
 
-![Enrolments Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/images/test1.PNG)    
+![Enrolments Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/Screenshots/test01.PNG)    
 
 
 [Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/tests/Test01.txt)
@@ -60,12 +60,12 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 *To be replaced by students own screen shot including the students own details*   
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
+![Enrolments Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/Screenshots/test01.PNG)    
 
 *To be replaced by links to the students own text files*        
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
-[Tests Stage 2](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+[Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/tests/Test01.txt)
+[Tests Stage 2](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/Tests/test02.txt)
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
