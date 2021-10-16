@@ -58,11 +58,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 
 ### Student Testing
 
-*To be replaced by students own screen shot including the students own details*   
-
 ![Enrolments Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/Screenshots/test01.PNG)    
-
-*To be replaced by links to the students own text files*        
 
 [Tests Stage 1](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/tests/Test01.txt)
 [Tests Stage 2](https://github.com/kwhynn1/BlueJ-Apps/blob/master/app211-enrollments/Tests/test02.txt)
